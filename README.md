@@ -58,7 +58,7 @@ Reading only the first column tells you the wrong story.
 - Cheapest *flat* price: **Spaceship $79.98**, Porkbun $82.70, Dynadot $85.60
 - Widest renewal gap: **Network Solutions**, $159.98 → $299.98
 
-Raw data: [`data/ai-prices-2026-12.csv`](data/ai-prices-2026-12.csv)
+Raw data: [`ai-prices-2026-12.csv`](ai-prices-2026-12.csv)
 
 ---
 
@@ -70,7 +70,7 @@ Raw data: [`data/ai-prices-2026-12.csv`](data/ai-prices-2026-12.csv)
 - **Availability.** A cheap price on an unavailable name is worth nothing.
 - **Every TLD.** This snapshot is `.ai`-focused because `.ai` has the most
   misleading pricing. `.com`, `.in`, `.io` and `.co` are stubs in
-  [`data/first-year-prices-2026-12.csv`](data/first-year-prices-2026-12.csv).
+  [`first-year-prices-2026-12.csv`](first-year-prices-2026-12.csv).
 
 ---
 
